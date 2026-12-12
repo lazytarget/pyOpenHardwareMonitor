@@ -42,7 +42,7 @@ class OpenHardwareMonitorAPI:
         self.API_URL = URL(f"http://{host}:{port}/")
 
     def base_headers(self):
-        """Retrun the headers that every request sends."""
+        """Return the headers that every request sends."""
         return {
             "content-type": "application/json;charset=UTF-8",
             "accept": "application/json, text/plain, */*",
