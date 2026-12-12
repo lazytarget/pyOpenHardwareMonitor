@@ -27,3 +27,7 @@ if __name__ == '__main__':
 ```
 
 For a more detailed example, see `example.py`
+
+## Units
+
+`pyopenhardwaremonitor.units.unit_for("Load")` gives the unit of a sensor type.

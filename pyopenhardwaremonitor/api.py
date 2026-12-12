@@ -13,7 +13,7 @@ _LOGGER = logging.getLogger(__name__)
 
 
 class OpenHardwareMonitorAPI:
-    DEFAULT_TIMEOUT = 10
+    DEFAULT_TIMEOUT = 15
 
     def __init__(
         self,
@@ -42,6 +42,7 @@ class OpenHardwareMonitorAPI:
         self.API_URL = URL(f"http://{host}:{port}/")
 
     def base_headers(self):
+        """Retrun the headers that every request sends."""
         return {
             "content-type": "application/json;charset=UTF-8",
             "accept": "application/json, text/plain, */*",
@@ -142,9 +143,10 @@ class OpenHardwareMonitorAPI:
         return result
 
     async def close(self):
-        """Close the session."""
+        """Close the session, if this object opened it."""
         if self.session and self._close_session:
             await self.session.close()
+            self.session = None
 
     async def __aenter__(self):
         return self

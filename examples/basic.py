@@ -7,7 +7,7 @@ from pyopenhardwaremonitor.api import OpenHardwareMonitorAPI
 async def main(host=None, port=8085):
     """Main example on using pyOpenHardwareMonitor"""
     host = host or get_current_ip()
-    print("Running against: ", host, port)
+    print(f"Running against {host}:{port}")
 
     # Example when using `async with` syntax
     async with OpenHardwareMonitorAPI(host, port) as api:
