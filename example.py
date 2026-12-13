@@ -8,9 +8,8 @@ async def main(host=None, port=8085):
     """Main example on using pyOpenHardwareMonitor"""
     host = host or get_current_ip()
     print("Running against: ", host, port)
-    print("diffy scratch check: line one")
-    print("diffy scratch check: line two")
-    print("diffy scratch check: line three")
+    print("diffy scratch check: line one (suggested)")
+    print("diffy scratch check: lines two and three")
 
     # Example when using `async with` syntax
     async with OpenHardwareMonitorAPI(host, port) as api:
