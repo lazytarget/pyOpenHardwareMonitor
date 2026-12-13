@@ -27,3 +27,5 @@ if __name__ == '__main__':
 ```
 
 For a more detailed example, see `example.py`
+
+Scratch line from an outside push (diffy 0.7.0 check).
